@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# LeetCode cache files
+.leetcode_id_map_*.json
+
+# Claude workspace
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
